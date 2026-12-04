@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Binary Gods Author Site</title>
 <meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex, nofollow"><!-- Pre-launch: keeps search engines out. Delete this line on launch day. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -106,7 +107,8 @@ figure { margin: 0; }
 /* Sections */
 section.block .wrap { padding-block: 72px; border-top: 1px solid var(--line); display: grid; grid-template-columns: 220px 1fr; gap: 40px; }
 section.block h2 { font-size: 40px; }
-.prose { max-width: 64ch; display: grid; gap: 18px; min-width: 0; }
+section.block .wrap > * { min-width: 0; }
+.prose { max-width: 64ch; display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; min-width: 0; }
 .prose .lede { font-size: 21px; line-height: 1.55; }
 .prose .bookcopy { font-size: 20px; line-height: 1.6; }
 .note { font-family: var(--mono); font-size: 12px; color: var(--accent); }
@@ -161,7 +163,7 @@ footer .wrap { padding-block: 36px 48px; border-top: 1px solid var(--line); disp
 @media (max-width: 820px) {
   .hero .wrap { grid-template-columns: 1fr; gap: 40px; padding-block: 40px 56px; }
   .cover { max-width: 340px; }
-  .books { grid-template-columns: repeat(2, 1fr); gap: 22px 16px; }
+  .books { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 16px; }
   .author-row { grid-template-columns: 1fr; }
   .author-row img { max-width: 260px; }
   section.block .wrap { grid-template-columns: 1fr; gap: 20px; padding-block: 56px; }
@@ -202,17 +204,48 @@ footer .wrap { padding-block: 36px 48px; border-top: 1px solid var(--line); disp
 .more-ex a { color: var(--ink); text-decoration-color: var(--accent); text-underline-offset: 3px; }
 .more-ex .src { margin-right: 6px; }
 .excerpt .src { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+
+/* Reader magnet: the free story */
+.magnet { display: grid; grid-template-columns: minmax(0, 220px) minmax(0, 1fr); gap: 36px; align-items: center; }
+.magnet .mcover { margin: 0; position: relative; aspect-ratio: 800 / 1131; max-width: 100%; background: #07090D; overflow: hidden; box-shadow: 0 2px 4px rgba(0,0,0,.18), 0 20px 48px -12px rgba(0,0,0,.45); }
+.magnet .mcover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.magnet .mcover .stand-in { position: absolute; inset: 0; display: none; padding: 22px 18px; flex-direction: column; justify-content: space-between; color: #E9E4D8; background: radial-gradient(circle at 50% 38%, rgba(214,165,70,.20), rgba(7,9,13,0) 62%), #07090D; }
+.magnet .mcover.no-img img { display: none; }
+.magnet .mcover.no-img .stand-in { display: flex; }
+.stand-in .s-kicker { font-family: var(--mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #D6A546; }
+.stand-in .s-title { font-family: var(--display); font-size: 30px; line-height: 1.05; }
+.stand-in .s-by { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: #9AA6B6; }
+.magnet .mtext { display: grid; gap: 16px; min-width: 0; }
+.magnet h3 { font-size: 36px; }
+.magnet .free { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.magnet .facts { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.magnet .facts li { font-family: var(--mono); font-size: 12px; padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
+.magnet .mcta { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.magnet .soon { font-size: 15px; color: var(--muted); }
+@media (max-width: 820px) {
+  .magnet { grid-template-columns: 1fr; gap: 24px; }
+  .magnet .mcover { max-width: 220px; }
+}
+
+/* Merch teaser */
+.merch { display: grid; gap: 18px; }
+.merch .shot { margin: 0; background: #F3E9DE; overflow: hidden; max-width: 520px; }
+.merch .shot img { width: 100%; height: auto; display: block; }
+.merch .shot figcaption { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 14px; font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-top: 0; }
+.merch .math { font-family: var(--mono); font-size: 14px; color: var(--accent); }
+.merch .mcta { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.merch .soon { font-size: 15px; color: var(--muted); }
 </style>
 </head>
 <body>
 
-<div class="draft"><div class="wrap"><span>DRAFT · Not public · All copy is placeholder for the author to revise</span><span>v0.9 · Nov 2026</span></div></div>
+<div class="draft"><div class="wrap"><span>DRAFT · Not public · All copy is placeholder for the author to revise</span><span>v0.10 · Dec 2026</span></div></div>
 
 <header><div class="wrap">
   <a class="byline" href="#top">Steven E. Schaefer</a>
   <nav aria-label="Main">
-    <div class="row"><span class="row-label">Binary Gods</span><a href="#book">The Novel</a><a href="excerpt.html">Excerpts</a><a href="#world">The World</a><a href="#praise">Praise</a><a href="#news">News</a></div>
-    <div class="row"><a href="#author">The Author</a><a href="#travels">Travels</a><a class="sub" href="#list">Subscribe to the newsletter</a></div>
+    <div class="row"><span class="row-label">Binary Gods</span><a href="#book">The Novel</a><a href="excerpt.html">Excerpts</a><a href="#free-story">Free Story</a><a href="#world">The World</a><a href="#praise">Praise</a><a href="#news">News</a></div>
+    <div class="row"><a href="#author">The Author</a><a href="#travels">Travels</a><a href="#merch">Merch</a><a class="sub" href="#list">Subscribe to the newsletter</a></div>
   </nav>
 </div></header>
 
@@ -271,6 +304,37 @@ footer .wrap { padding-block: 36px 48px; border-top: 1px solid var(--line); disp
     <p class="lede">The novel opens before anyone exists: the birth of the universe and the first stirrings of life, asking whether the first code was binary.</p>
     <div class="ex-cta"><a class="btn" href="excerpt.html">Start with the Prelude</a><span class="src">About a 2-minute read</span></div>
     <p class="more-ex"><span class="src">Then:</span> <a href="excerpt-mia.html">Mia</a>, a session transcript · <a href="excerpt-prey.html">Prey</a>, taken · <a href="excerpt-prayer.html">Binary Prayer</a>, on the cliffs</p>
+  </div>
+</div></section>
+
+<section class="block" id="free-story"><div class="wrap">
+  <div><span class="label">Free Story</span><h2 style="margin-top:10px">Before Soma, there was Aiko</h2></div>
+  <div class="prose" style="max-width:none">
+    <div class="magnet">
+      <figure class="mcover" id="magnet-cover">
+        <img src="images/involuntary-cover.jpg" width="800" height="1131" loading="lazy" alt="Cover of Involuntary by Steven E. Schaefer: a woman with closed eyes, her chest opened to show a glowing heart and her mind dissolving into a web of light above a distant city.">
+        <div class="stand-in" aria-hidden="true">
+          <span class="s-kicker">A Binary Gods story</span>
+          <span class="s-title">Involuntary</span>
+          <span class="s-by">Steven E. Schaefer</span>
+        </div>
+      </figure>
+      <div class="mtext">
+        <span class="free">Free for newsletter readers</span>
+        <h3><em>Involuntary</em></h3>
+        <p>Aiko Moto is a scientist, a wife, and in time the mother of the man who will build minds. <em>Involuntary</em> is her story, from the years before her son was born to the years that shaped him, most of it only glimpsed in <em>Binary Gods</em>. Read it on its own, or as a way into Book One.</p>
+        <ul class="facts" aria-label="About the story">
+          <li>A Binary Gods story</li>
+          <li>Ebook · free</li>
+          <li>Coming soon</li>
+        </ul>
+        <div class="mcta">
+          <a class="btn" id="magnet-btn" href="#list">Get the free story</a>
+          <span class="soon" id="magnet-soon">Join the newsletter and it arrives in your inbox the day it's ready.</span>
+        </div>
+        <p class="note">→ Placeholder copy and cover (AI image, a reference for Vinny). Rewrite the blurb in your own words; keep it spoiler-free. When BookFunnel is set up, paste its link into the script at the bottom of this file.</p>
+      </div>
+    </div>
   </div>
 </div></section>
 
@@ -345,6 +409,31 @@ footer .wrap { padding-block: 36px 48px; border-top: 1px solid var(--line); disp
   </div>
 </div></section>
 
+<section class="block" id="merch"><div class="wrap">
+  <div><span class="label">Merch</span><h2 style="margin-top:10px">Wear the code</h2></div>
+  <div class="prose">
+    <div class="merch">
+      <figure class="shot">
+        <img src="images/shirt-10101-blackjack.jpg" width="1000" height="1094" loading="lazy" alt="The shirt in two colors, front and back: black with white lettering and natural with charcoal lettering. The front reads 10101, the back reads Blackjack.">
+        <figcaption><span>Black · white print</span><span>Natural · charcoal print</span></figcaption>
+      </figure>
+      <p class="math">10101 = 16 + 4 + 1 = 21</p>
+      <p>Soft cotton tees for readers who get the joke. The first design reads <strong>10101</strong> on the front, which is 21 in binary, and names the game on the back.</p>
+      <ul class="facts" aria-label="About the merch" style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px">
+        <li class="chip">Soft cotton tee</li>
+        <li class="chip">Black or natural</li>
+        <li class="chip">Made to order</li>
+        <li class="chip" id="merch-status">Coming soon</li>
+      </ul>
+      <div class="mcta">
+        <a class="btn" id="merch-btn" href="#list">Tell me when it's ready</a>
+        <span class="soon" id="merch-soon">The newsletter will announce the shop first.</span>
+      </div>
+      <p class="note">→ Placeholder mockup. Replace with the print shop's product photos once you've approved a sample. When the shop is live, paste its link into the script at the bottom of this file.</p>
+    </div>
+  </div>
+</div></section>
+
 <section class="block" id="news"><div class="wrap">
   <div><span class="label">News</span><h2 style="margin-top:10px">The road to publication</h2></div>
   <div class="prose">
@@ -363,6 +452,7 @@ footer .wrap { padding-block: 36px 48px; border-top: 1px solid var(--line); disp
     <p class="lede">Occasional letters about <em>Binary Gods</em>, new stories, and photographs from the road, sent only when there's something worth saying.</p>
     <div class="signup-card">
       <ul class="perks">
+        <li><span class="bit">0</span><span><em>Involuntary</em>, a free Binary Gods story about Soma's mother, Aiko</span></li>
         <li><span class="bit">01</span><span>The cover reveal, before it appears anywhere else</span></li>
         <li><span class="bit">10</span><span>The publication date, the moment it's set</span></li>
         <li><span class="bit">11</span><span>Notes from the writing desk on the world, the science and the next book</span></li>
@@ -614,6 +704,41 @@ footer .wrap { padding-block: 36px 48px; border-top: 1px solid var(--line); disp
     io.observe(cv);
   } else play();
   window.addEventListener('resize', build);
+})();
+</script>
+<script>
+(function () {
+  // ===== FREE STORY SETTINGS =====
+  // When the BookFunnel download page is ready, paste its full link between the quotes
+  // (for example 'https://dl.bookfunnel.com/abc123'). Leave it empty and the button
+  // sends visitors to the newsletter sign-up instead.
+  var BOOKFUNNEL_URL = '';
+  // ===============================
+
+  // If the cover image is missing, show a simple typeset stand-in instead of a broken image.
+  var fig = document.getElementById('magnet-cover'), img = fig.querySelector('img');
+  function noImg() { fig.classList.add('no-img'); }
+  if (img.complete && !img.naturalWidth) noImg(); else img.addEventListener('error', noImg);
+
+  // ===== MERCH SETTINGS =====
+  // When the shop is live, paste its full link between the quotes (for example
+  // 'https://shop.steveneschaefer.com'). Leave it empty and the button points to the newsletter.
+  var SHOP_URL = '';
+  // ==========================
+  if (/^https:\/\//.test(SHOP_URL)) {
+    var mb = document.getElementById('merch-btn');
+    mb.href = SHOP_URL; mb.target = '_blank'; mb.rel = 'noopener'; mb.textContent = 'Visit the shop';
+    document.getElementById('merch-soon').textContent = 'Printed to order and shipped by our print partner.';
+    document.getElementById('merch-status').textContent = 'Available now';
+  }
+
+  if (/^https:\/\//.test(BOOKFUNNEL_URL)) {
+    var btn = document.getElementById('magnet-btn');
+    btn.href = BOOKFUNNEL_URL; btn.target = '_blank'; btn.rel = 'noopener';
+    document.getElementById('magnet-soon').textContent = 'Opens BookFunnel, where you choose your reading app.';
+    var chips = document.querySelectorAll('.magnet .facts li');
+    chips[chips.length - 1].textContent = 'Available now';
+  }
 })();
 </script>
 <script>
