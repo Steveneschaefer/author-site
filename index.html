@@ -235,11 +235,18 @@ footer .wrap { padding-block: 36px 48px; border-top: 1px solid var(--line); disp
 .merch .math { font-family: var(--mono); font-size: 14px; color: var(--accent); }
 .merch .mcta { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
 .merch .soon { font-size: 15px; color: var(--muted); }
+
+/* Series volumes */
+.hero .vol { margin: 10px 0 0; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.hero .vol-num { font-family: var(--mono); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.hero .vol-name { font-family: var(--display); font-size: clamp(30px, 4.4vw, 48px); line-height: 1.05; }
+.books.two { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 460px; gap: 22px; }
+.books .kind { margin-top: 2px; }
 </style>
 </head>
 <body>
 
-<div class="draft"><div class="wrap"><span>DRAFT · Not public · All copy is placeholder for the author to revise</span><span>v0.10 · Dec 2026</span></div></div>
+<div class="draft"><div class="wrap"><span>DRAFT · Not public · All copy is placeholder for the author to revise</span><span>v0.11 · Dec 2026</span></div></div>
 
 <header><div class="wrap">
   <a class="byline" href="#top">Steven E. Schaefer</a>
@@ -252,12 +259,13 @@ footer .wrap { padding-block: 36px 48px; border-top: 1px solid var(--line); disp
 <main id="top">
 <section class="hero"><div class="wrap">
   <div>
-    <span class="label">A novel in four books · 2035–2063</span>
+    <span class="label">The Binary Gods series</span>
     <h1>Binary Gods</h1>
+    <p class="vol"><span class="vol-num">Book One</span> <span class="vol-name">Temperamentum</span></p>
     <p class="tag">Zeros and ones become minds. Minds become gods. And somebody has to have started it.</p>
     <div class="status">
-      <span class="chip live">In structural edit</span>
-      <span class="chip">Publication date to be announced</span>
+      <span class="chip live">Coming soon</span>
+      <span class="chip">Book Two not far behind</span>
     </div>
     <div class="cta">
       <a class="btn" href="#list">Get updates</a>
@@ -265,7 +273,7 @@ footer .wrap { padding-block: 36px 48px; border-top: 1px solid var(--line); disp
     </div>
   </div>
   <figure class="cover">
-    <img src="images/cover-binary-gods.jpg" width="1024" height="1536" alt="Cover of Binary Gods by Steven E. Schaefer: two figures face each other across a glowing double helix in a field of stars.">
+    <img src="images/book1-temperamentum.jpg" width="1024" height="1536" alt="Cover of Temperamentum, a Binary Gods novel by Steven E. Schaefer: a man and a woman in profile on either side of a glowing double helix, with two small figures walking toward the light between them.">
   </figure>
 </div></section>
 
@@ -279,15 +287,13 @@ footer .wrap { padding-block: 36px 48px; border-top: 1px solid var(--line); disp
 <section class="block" id="book"><div class="wrap">
   <div><span class="label">The Book</span><h2 style="margin-top:10px">A love story at the edge of the substrate</h2></div>
   <div class="prose">
-    <p class="bookcopy"><em>Binary Gods</em> is a literary science fiction thriller told in four books. It is the first in a series.</p>
+    <p class="bookcopy"><em>Binary Gods</em> is a literary science fiction thriller, and the beginning of the Binary Gods series. It opens in two books: <em>Temperamentum</em>, coming soon, and <em>Transcension</em>, not far behind.</p>
     <p class="bookcopy">At the center is the love story of Amara, a physicist, and Soma, a digital architect, who come of age in a future increasingly shared with synthetic life and shadowed by existential threats. The series asks what we owe to what we create. If a soul can be written in ones and zeros, who is the creator, who the created, and did the loop ever have a beginning?</p>
-    <ol class="books" aria-label="The four books of Binary Gods">
-      <li><img src="images/book1-origin.jpg" width="398" height="569" loading="lazy" alt="Cover of Book One, Origin: a single bright star in deep blue space."><div><span class="num">Book One</span><span class="name">Origin</span><span class="kind">2035 →</span></div></li>
-      <li><img src="images/book2-ascent.jpg" width="472" height="668" loading="lazy" alt="Cover of Book Deux, Ascent: a golden burst of light rising from a dark horizon."><div><span class="num">Book Deux</span><span class="name">Ascent</span></div></li>
-      <li><img src="images/book3-loop.jpg" width="577" height="866" loading="lazy" alt="Cover of Book III, Loop: concentric golden rings around a point of light."><div><span class="num">Book III</span><span class="name">Loop</span></div></li>
-      <li><img src="images/book4-transcension.jpg" width="448" height="672" loading="lazy" alt="Cover of Book IV, Transcension: two figures stand before a towering column of light."><div><span class="num">Book IV</span><span class="name">Transcension</span><span class="kind">→ 2063</span></div></li>
+    <ol class="books two" aria-label="The first two books of the Binary Gods series">
+      <li><img src="images/book1-temperamentum.jpg" width="1024" height="1536" loading="lazy" alt="Cover of Book One, Temperamentum: a man and a woman in profile on either side of a glowing double helix."><div><span class="num">Book One</span><span class="name">Temperamentum</span><span class="kind">Coming soon</span></div></li>
+      <li><img src="images/book2-transcension.jpg" width="1024" height="1536" loading="lazy" alt="Cover of Book Two, Transcension: two figures stand before a towering gateway of golden light."><div><span class="num">Book Two</span><span class="name">Transcension</span><span class="kind">Not far behind</span></div></li>
     </ol>
-    <p class="frames">The four books are framed by a Prelude and a Postlude.</p>
+    <p class="frames">The beginning of the Binary Gods series.</p>
     <div>
       <span class="label">For readers of</span>
       <div class="comps" style="margin-top:8px"><span>Kazuo Ishiguro</span><span>Richard Powers</span><span>Ted Chiang</span><span>Cormac McCarthy</span></div>
@@ -385,7 +391,7 @@ footer .wrap { padding-block: 36px 48px; border-top: 1px solid var(--line); disp
       <img src="images/author-steven-schaefer.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Steven E. Schaefer in a dark suit and glasses against a black background.">
       <div class="text">
         <p>Steven E. Schaefer has spent his career bringing innovations from concept to market. Beginning in business as a CPA, he has focused on life sciences, healthcare and technology. As a CEO and adviser, he has collaborated with engineers, clinicians and data scientists around the world. He remains deeply grateful for those relationships and opportunities to learn from them.</p>
-        <p><em>Binary Gods</em> grew from a lifelong love of reading and a desire to tell a story of his own. It is his first novel.</p>
+        <p><em>Binary Gods</em> grew from a lifelong love of reading and a desire to tell a story of his own. <em>Temperamentum</em>, Book One of the series, is his first novel.</p>
         <p>His work is published through his independent imprint, <a href="https://steveneschaefer.github.io/estebanpress-site/">Esteban Press</a>.</p>
       </div>
     </div>
@@ -435,13 +441,12 @@ footer .wrap { padding-block: 36px 48px; border-top: 1px solid var(--line); disp
 </div></section>
 
 <section class="block" id="news"><div class="wrap">
-  <div><span class="label">News</span><h2 style="margin-top:10px">The road to publication</h2></div>
+  <div><span class="label">News</span><h2 style="margin-top:10px">What&rsquo;s next</h2></div>
   <div class="prose">
     <ol class="timeline">
-      <li class="done"><span class="dot"></span><span class="when">2026</span><span class="what">Manuscript complete</span></li>
-      <li class="now"><span class="dot"></span><span class="when">Nov 2026</span><span class="what">Structural edit under way</span></li>
-      <li><span class="dot"></span><span class="when">2027</span><span class="what">Cover art</span></li>
-      <li><span class="dot"></span><span class="when">To be announced</span><span class="what">Publication by Esteban Press</span></li>
+      <li class="now"><span class="dot"></span><span class="when">Coming soon</span><span class="what"><em>Binary Gods</em>, Book One: <em>Temperamentum</em></span></li>
+      <li><span class="dot"></span><span class="when">Not far behind</span><span class="what"><em>Binary Gods</em>, Book Two: <em>Transcension</em></span></li>
+      <li><span class="dot"></span><span class="when">And after that</span><span class="what">More of the Binary Gods series</span></li>
     </ol>
   </div>
 </div></section>
@@ -453,8 +458,8 @@ footer .wrap { padding-block: 36px 48px; border-top: 1px solid var(--line); disp
     <div class="signup-card">
       <ul class="perks">
         <li><span class="bit">0</span><span><em>Involuntary</em>, a free Binary Gods story about Soma's mother, Aiko</span></li>
-        <li><span class="bit">01</span><span>The cover reveal, before it appears anywhere else</span></li>
-        <li><span class="bit">10</span><span>The publication date, the moment it's set</span></li>
+        <li><span class="bit">01</span><span>The cover reveals, before they appear anywhere else</span></li>
+        <li><span class="bit">10</span><span>Release dates for Book One and Book Two, the moment they're set</span></li>
         <li><span class="bit">11</span><span>Notes from the writing desk on the world, the science and the next book</span></li>
         <li><span class="bit">100</span><span>New stories and photographs, including the story of an African journey</span></li>
       </ul>
